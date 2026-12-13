@@ -1,50 +1,132 @@
-![logo]("data:image/png;base64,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")
-<h1 align="center">Hi 👋, I'm Satya Prakash Nirala</h1>
-<h3 align="center">A passionate MERN Stack Developer</h3>
-<img align="right" alt="Coding" width="440" src="https://camo.githubusercontent.com/5ddf73ad3a205111cf8c686f687fc216c2946a75005718c8da5b837ad9de78c9/68747470733a2f2f7468756d62732e6766796361742e636f6d2f4576696c4e657874446576696c666973682d736d616c6c2e676966">
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2A9D8F,100:457B9D&height=190&section=header&text=Satya%20Prakash%20Nirala&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Backend-focused&descSize=18&descAlignY=58&animation=fadeIn" alt="Satya Prakash Nirala, Full Stack Developer" width="100%" />
+</p>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=SPN288&label=Profile%20views&color=0e75b6&style=flat" alt="SPN288" /> </p>
+<p align="center">
+  <a href="https://spn288.github.io/Portfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=2A9D8F&center=true&vCenter=true&width=620&lines=Assistant+System+Engineer+%40+TCS%2C+Bengaluru;Node.js+%C2%B7+Angular+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Building+real-time+apps+and+developer+tools" alt="Assistant System Engineer at TCS, Bengaluru. Node.js, Angular, PostgreSQL, MongoDB. Building real-time apps and developer tools." />
+  </a>
+</p>
 
-- 📫 How to reach me **spnirala288@gmail.com**
+<p align="center">
+  <a href="https://spn288.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-2A9D8F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/satya-prakash-nirala-6a30b2225"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjQiIGN5PSI0IiByPSIyLjQiLz48cmVjdCB4PSIyIiB5PSI4IiB3aWR0aD0iNCIgaGVpZ2h0PSIxNCIvPjxyZWN0IHg9IjkiIHk9IjgiIHdpZHRoPSI0IiBoZWlnaHQ9IjE0Ii8%2BPHBhdGggZD0iTTEzIDEyLjVDMTMgMTAgMTQuOCA4IDE3LjYgOCAyMC42IDggMjIgMTAgMjIgMTMuNlYyMmgtNHYtNy40YzAtMS44LS43LTIuOC0yLjItMi44LTEuNiAwLTIuOCAxLjEtMi44IDIuOHoiLz48L3N2Zz4%3D" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/spn288/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="mailto:spnirala288@gmail.com"><img src="https://img.shields.io/badge/Email-E76F51?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://spn288.github.io/Portfolio/assets/SPNirala.pdf"><img src="https://img.shields.io/badge/Resume-1E2530?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
+</p>
 
+---
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
- </a>
-    
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> 
-    </a> 
-    
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> 
-    </a> 
-    
-    
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-        
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-        
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-        
-        
+## 👋 About me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=SPN288&" alt="SPN288" /></p>
+I'm a full stack developer who leans backend: APIs, databases, and the plumbing that keeps apps fast and reliable.
 
-<!--
-**SPN288/SPN288** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 💼 **Assistant System Engineer at TCS**, Bengaluru: full-stack work on Node.js, Angular and PostgreSQL, mostly on the backend
+- 🛠️ Previously **Full Stack Developer at CSharpTek**: Node.js / Express APIs with MongoDB, and React Native app features
+- 🎓 **B.Tech in Computer Science & System Engineering**, KIIT University (2021–2025)
+- 🔭 Lately building **real-time apps** (Socket.IO chat) and **developer tools** (a Chrome DevTools extension)
+- 📫 Reach me at **spnirala288@gmail.com**
 
-Here are some ideas to get you started:
+## 🧰 Tech stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+<table>
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,java,py&perline=10" alt="JavaScript, TypeScript, Java, Python" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&perline=10" alt="Node.js, Express, FastAPI" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Frontend &amp; mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,angular,html,css,tailwind&perline=10" alt="React and React Native, Angular, HTML, CSS, Tailwind CSS" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,mysql&perline=10" alt="PostgreSQL, MongoDB, Redis, MySQL" /></td>
+  </tr>
+  <tr>
+    <td align="right"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode&perline=10" alt="Git, GitHub, Docker, Postman, VS Code" /></td>
+  </tr>
+</table>
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SPN288/varta">💬 Varta</a></h3>
+      <p>Real-time mobile chat app with online presence, last-seen status, image messages and voice notes. The backend uses JWT auth, rate limiting, and idempotent message sends, so a retry never creates a duplicate message.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+        <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+      </p>
+      <p><a href="https://github.com/SPN288/varta">App</a> · <a href="https://github.com/SPN288/Varta_Backend">Backend</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SPN288/Devtrace">🔍 DevTrace</a></h3>
+      <p>Chrome DevTools extension for debugging frontend API calls: capture and filter XHR/Fetch requests, inspect JWTs with expiry checks and sensitive-data masking, and export to Postman collections or cURL.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome Manifest V3" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+      </p>
+      <p><a href="https://github.com/SPN288/Devtrace">Source</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anandharshit712/Argus-SOC">🛡️ Argus SOC</a></h3>
+      <p>Graph-based Security Operations Center, built by a team of three for Graph Hacks 2026. AI agents correlate attacks across a FalkorDB graph mapped to MITRE ATT&amp;CK. I built the FastAPI backend and the React analyst console.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/FalkorDB-FF4438?style=flat-square" alt="FalkorDB" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      </p>
+      <p><a href="https://github.com/anandharshit712/Argus-SOC">Source</a> · <a href="https://drive.google.com/file/d/1CeCtUZe2VuNMwFjtfLAYOUFt1TaVpkJG/view?usp=sharing">Demo video</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/SPN288/ArashAid_app">🚑 Crash Aid</a></h3>
+      <p>Android app that detects accidents in real time from GPS, accelerometer and gyroscope data. It alerts people within 500 m and shows hospital bed availability.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
+      </p>
+      <p><a href="https://github.com/SPN288/ArashAid_app">Source</a></p>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>More builds</b></summary>
+<br />
+
+| Project | What it is | Links |
+| --- | --- | --- |
+| **R-Record** | Rent management system | [Live](https://r-record.vercel.app) · [Source](https://github.com/SPN288/R-record) |
+| **KIIT Store** | Store platform with role-based access (Admin / Manager / User) and JWT auth | [Live](https://kiitstore.netlify.app/) · [Source](https://github.com/SPN288/Admin_System) |
+| **ZELIOUS** | MERN food-ordering app: browse restaurants and menus, place orders | [Live](https://zelious.onrender.com/) · [Source](https://github.com/SPN288/ZELIOUS) |
+| **Book My Show Clone** | React movie-booking UI using the TMDB API | [Live](https://bookmyshowclonespn.netlify.app/) · [Source](https://github.com/SPN288/Book-My-Show-Clone) |
+
+</details>
+
+## 📈 GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=SPN288&theme=dark&hide_border=true&background=0D1117&ring=2A9D8F&fire=E76F51&currStreakLabel=2A9D8F" />
+    <img src="https://streak-stats.demolab.com/?user=SPN288&hide_border=true&ring=2A9D8F&fire=E76F51&currStreakLabel=2A9D8F" alt="GitHub contribution streak for SPN288" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:457B9D,100:2A9D8F&height=100&section=footer" alt="" width="100%" />
+</p>
