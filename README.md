@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://spn288.github.io/Portfolio/">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=2A9D8F&center=true&vCenter=true&width=620&lines=Assistant+System+Engineer+%40+TCS%2C+Bengaluru;Node.js+%C2%B7+Angular+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Building+real-time+apps+and+developer+tools" alt="Assistant System Engineer at TCS, Bengaluru. Node.js, Angular, PostgreSQL, MongoDB. Building real-time apps and developer tools." />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1200&color=2A9D8F&center=true&vCenter=true&width=620&lines=Node.js+%C2%B7+Angular+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Building+real-time+apps+and+developer+tools" alt="Node.js, Angular, PostgreSQL, MongoDB. Building real-time apps and developer tools." />
   </a>
 </p>
 
@@ -22,10 +22,6 @@
 ## 👋 About me
 
 I'm a full stack developer who leans backend: APIs, databases, and the plumbing that keeps apps fast and reliable.
-
-- 💼 **Assistant System Engineer at TCS**, Bengaluru: full-stack work on Node.js, Angular and PostgreSQL, mostly on the backend
-- 🛠️ Previously **Full Stack Developer at CSharpTek**: Node.js / Express APIs with MongoDB, and React Native app features
-- 🎓 **B.Tech in Computer Science & System Engineering**, KIIT University (2021–2025)
 - 🔭 Lately building **real-time apps** (Socket.IO chat) and **developer tools** (a Chrome DevTools extension)
 - 📫 Reach me at **spnirala288@gmail.com**
 
